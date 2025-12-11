@@ -10,3 +10,4 @@
 *.pid
 *.d
 *.initscript
+tmp/
